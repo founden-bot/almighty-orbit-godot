@@ -41,11 +41,11 @@ godot --headless --path . --script res://tools/verify_import.gd
 
 Replace `orbit.glb` with your own animated GLB, or instance it in `main.tscn` under the same `Orbit` node. If your character imports with a different tree, update the path to its `AnimationPlayer` and use the clip names printed in the Output panel.
 
-Characters downloaded from Mixamo come as separate FBX files. The free converter at [almighty.you/mixamo-to-glb](https://almighty.you/mixamo-to-glb) merges a character and its animation FBXs into one GLB in your browser. The step-by-step guide is at [almighty.you/guides/import-animated-glb-godot](https://almighty.you/guides/import-animated-glb-godot). It also offers the source FBX files of Orbit.
+Characters downloaded from Mixamo come as separate FBX files. The free converter at [almighty.you/mixamo-to-glb](https://almighty.you/mixamo-to-glb?utm_source=github&utm_medium=readme&utm_campaign=godot-orbit) merges a character and its animation FBXs into one GLB in your browser. The step-by-step guide is at [almighty.you/guides/import-animated-glb-godot](https://almighty.you/guides/import-animated-glb-godot?utm_source=github&utm_medium=readme&utm_campaign=godot-orbit). It also offers the source FBX files of Orbit.
 
 ## Need an original character?
 
-[Almighty Studio](https://almighty.you) makes a textured 3D model from a prompt or an image and exports it as a GLB. Starting a trial needs a card, which is only checked with your bank, and gives 3 credits, enough for a first model. There is no subscription. After that you buy credits only if you choose to.
+[Almighty Studio](https://almighty.you/?utm_source=github&utm_medium=readme&utm_campaign=godot-orbit) makes a textured 3D model from a prompt or an image and exports it as a GLB. Starting a trial needs a card, which is only checked with your bank, and gives 3 credits, enough for a first model. There is no subscription. After that you buy credits only if you choose to.
 
 ## License
 
