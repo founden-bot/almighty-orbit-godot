@@ -45,7 +45,13 @@ Characters downloaded from Mixamo come as separate FBX files. The free converter
 
 ## Need an original character?
 
-[Almighty Studio](https://almighty.you/?utm_source=github&utm_medium=readme&utm_campaign=godot-orbit) makes a textured 3D model from a prompt or an image and exports it as a GLB. Starting a trial needs a card, which is only checked with your bank, and gives 3 credits, enough for a first model. There is no subscription. After that you buy credits only if you choose to.
+[Almighty Studio](https://almighty.you/?from=godot&utm_source=github&utm_medium=readme&utm_campaign=godot-orbit) generates textured 3D characters from a prompt or concept art and exports a **Mixamo-ready FBX** (100K triangles, PBR textures embedded inside the file) or a **Web GLB** for Godot.
+
+1. Describe your character in an A-pose (or upload concept art) and download the **FBX**.
+2. Auto-rig it in Mixamo and pick the animations your game needs.
+3. Merge the FBXs into one GLB with [Mixamo to GLB](https://almighty.you/mixamo-to-glb?utm_source=github&utm_medium=readme&utm_campaign=godot-orbit) and drop it straight into this Godot project.
+
+Starting a free trial requires a card (checked with your bank, never charged) and gives 3 credits, enough for your first character. There is no subscription. A model costs 1.5 credits, and credit packs start at $5 for 10 credits.
 
 ## License
 
