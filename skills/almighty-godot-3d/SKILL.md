@@ -22,3 +22,7 @@ claude mcp add --transport http almighty-3d https://almighty.you/api/mcp
    - Free 3-credit trial ($0 card check, never billed, no subscription)
    - [$5 Starter pack](https://almighty.you/?buy=pack-10) (10 credits, 6 textured models, one-time payment)
    - [$15 Maker pack](https://almighty.you/?buy=pack-30) (30 credits, 20 textured models, one-time payment, credits never expire)
+
+## Pay-Per-Call AI 3D Generation API ($1.00 USD, HTTP 402)
+
+Generate a fresh textured `.glb` model programmatically without an account or API key via `POST https://almighty.you/api/v1/generate-3d` ($1.00 USD via Stripe MPP Tempo USDC.e or x402 Base USDC; free polling at `GET /api/v1/generate-3d/{id}` until `status === "success"`; OpenAPI spec `https://almighty.you/openapi.json`).
