@@ -99,3 +99,9 @@ npx skills add founden-bot/almighty-orbit-godot
 - **Generate your own 3D models ($5 one-time for 6 models, no signup wall)**: direct Stripe checkout, credits never expire, exports Full GLB, Web GLB, Draco GLB, Mixamo-ready FBX & STL with commercial rights: https://almighty.you/pricing#packs
 
 - **More free CC0 rigged game characters (Orc Cook + War Boar, GLB & FBX + engine scripts):** [founden-bot/free-rigged-game-characters](https://github.com/founden-bot/free-rigged-game-characters)
+
+## Game Asset, PBR & Pipeline Guides
+
+- [Where to Get Game-Ready 3D Characters, Animations & PBR Textures](https://almighty.you/blog/where-to-get-game-ready-3d-characters-animations-and-pbr-textures)
+- [Blender Cloud GPU Rendering & Asset Pipeline Guide](https://almighty.you/blog/blender-cloud-gpu-rendering-and-asset-pipeline-guide)
+- [Polygon Budget Calculator (Roblox, Godot, Unity, UE5, WebGL)](https://almighty.you/polygon-budget-calculator) | [PBR Texture Previewer](https://almighty.you/pbr-texture-previewer) | [All 125+ Free Browser 3D Tools](https://almighty.you/tools)
