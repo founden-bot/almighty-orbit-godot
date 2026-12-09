@@ -122,3 +122,6 @@ All tools below run 100% client-side in your browser with no account and no serv
 - [Sketchfab Alternative (Zero-Upload Private GLB/FBX/USDZ Viewer)](https://almighty.you/sketchfab-alternative)
 - [Spline Alternative (Local GLB Compression & Web3D Prep)](https://almighty.you/spline-alternative)
 - [Browse All 170+ Free Zero-Upload Browser 3D Tools](https://almighty.you/tools)
+
+## Mixamo Skeleton3D Retargeting Guide
+- [Mixamo to Godot 4.3+ Skeleton3D Retargeting & BoneMap Guide](https://almighty.you/guides/godot-4-mixamo-animations-retargeting-guide) - Merge Mixamo clips into one GLB, map SkeletonProfileHumanoid BoneMap, lock root motion, and switch clips in GDScript.
