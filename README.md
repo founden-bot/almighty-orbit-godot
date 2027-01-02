@@ -148,7 +148,7 @@ Generate rigged GLB characters, textured props, or animated quadrupeds for Godot
 
 ## Blender 4.0-5.0 Export Audit Add-on & Commercial 3D Packs
 
-- **MIT Blender 4.0-5.0 GLB & Mixamo Prep Add-on:** Live Roblox 20K / WebGL 50K triangle audit, Z=0 ground normalize, one-click Draco GLB & embedded-texture FBX export — [download v2.0.0 on GitHub](https://github.com/founden-bot/almighty-blender-workflow/releases/tag/v2.0.0).
+- **MIT Blender 4.0-5.0 GLB & Mixamo Prep Add-on:** Live Roblox 20K / WebGL 50K triangle audit, Z=0 ground normalize, one-click Draco GLB & embedded-texture FBX export  -  [download v2.0.0 on GitHub](https://github.com/founden-bot/almighty-blender-workflow/releases/tag/v2.0.0).
 - **Custom rigged & animated characters (4 for $15, inspect in 3D before paying):** [almighty.you/game-characters](https://almighty.you/game-characters)
 - **Commercial Maker & Studio credit packs ($15 for 10 models, $50 for 35 models, credits valid for 12 months):** [almighty.you/pricing#packs](https://almighty.you/pricing#packs)
 - **Studio monthly rollover plans ($29/mo+) & pay-per-call 3D API:** [almighty.you/studios](https://almighty.you/studios)
@@ -169,3 +169,12 @@ Before shipping an original AI-generated 3D character in a commercial Steam, itc
 - **Interactive Release Checker & Runnable Godot 4 CC0 Sample ZIP:** https://almighty.you/game-character-license?utm_source=github&utm_medium=repo&utm_campaign=game_character_license
 - **Terms of Service §8 (Commercial Game Grant, rev 2026-12-31):** https://almighty.you/legal/terms#game-characters
 - **Included starter animations:** 10 motions from Quaternius Universal Animation Libraries 1 & 2 (CC0 1.0, not Adobe Mixamo). Extra Mixamo clips keep Adobe's raw-file restrictions; paid VRM exports disable redistribution (package FBX or GLB in game builds).
+
+## Q1 2027 & Global Game Jam 2027 Rigged Character Casts
+
+Building a full indie cast for Godot 4 or Global Game Jam 2027?
+
+- **Browser Godot 4 Playable Character Test (free, drop any GLB):** https://almighty.you/game-jam-character-test?utm_source=godot_assetlib&utm_medium=repo&utm_campaign=q1_2027
+- **4-Character & 10-Character Rigged Cast Packs (4 for $15, 10 for $30, inspect #1 in 3D before paying):** https://almighty.you/avatar-packs?utm_source=godot_assetlib&utm_medium=repo&utm_campaign=q1_2027
+- **Game Jam 3D Character Pack Hub (animated GLB + 65-bone FBX + 10 CC0 moves):** https://almighty.you/game-jam-3d-characters?utm_source=godot_assetlib&utm_medium=repo&utm_campaign=q1_2027
+- **Free Browser Mixamo to Godot 4 GLB Merger & Retargeting Guide:** https://almighty.you/guides/godot-4-mixamo-animations-retargeting-guide?utm_source=godot_assetlib&utm_medium=repo&utm_campaign=q1_2027
